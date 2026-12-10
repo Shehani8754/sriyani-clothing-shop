@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sriyani Clothing Shop | Fashion for Men, Women &amp; Children</title>
+  <meta name="description" content="Sriyani Clothing Shop — timeless fashion for every generation. Discover new collections for men, women and children.">
+  <meta name="theme-color" content="#202B2A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23202B2A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='42' fill='%23B38B55'%3ES%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body id="top">
+
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= A. Announcement bar ================= -->
+  <div class="announcement-bar" role="note">
+    <p class="mb-0">Discover Your Style <span class="sep" aria-hidden="true">|</span> New Collection Available Now</p>
+  </div>
+
+  <!-- ================= B. Header / navigation ================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container-xl header-inner">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-bar"></span><span class="toggler-bar"></span><span class="toggler-bar"></span>
+        </button>
+
+        <a class="brand" href="#top" aria-label="Sriyani Clothing Shop — home">
+          <span class="brand-name">Sriyani</span>
+          <span class="brand-tag">Clothing Shop</span>
+        </a>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav main-menu">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="#top">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#featured">Shop</a></li>
+            <li class="nav-item"><a class="nav-link" href="#featured" data-filter="men">Men</a></li>
+            <li class="nav-item"><a class="nav-link" href="#featured" data-filter="women">Women</a></li>
+            <li class="nav-item"><a class="nav-link" href="#featured" data-filter="children">Children</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="searchToggle" aria-label="Search products" aria-controls="searchPanel" aria-expanded="false">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </button>
+          <a class="icon-btn" id="adminLink" href="admin.html" aria-label="Admin dashboard" hidden>
+            <i class="bi bi-speedometer2" aria-hidden="true"></i>
+          </a>
+          <button type="button" class="icon-btn" id="accountBtn" aria-label="My account">
+            <i class="bi bi-person" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="icon-btn cart-btn" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart" aria-label="Shopping bag">
+            <i class="bi bi-bag" aria-hidden="true"></i>
+            <span class="cart-count is-empty" data-cart-count aria-live="polite">0</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search panel -->
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container-xl">
+        <form class="search-form" role="search" id="searchForm">
+          <i class="bi bi-search" aria-hidden="true"></i>
+          <label for="searchInput" class="visually-hidden">Search products</label>
+          <input type="search" id="searchInput" placeholder="Search for dresses, shirts, jeans…" autocomplete="off">
+          <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </form>
+        <div class="search-suggest" id="searchSuggest">
+          <span>Popular:</span>
+          <button type="button" data-term="Dress">Dress</button>
+          <button type="button" data-term="Shirt">Shirt</button>
+          <button type="button" data-term="Jacket">Jacket</button>
+          <button type="button" data-term="Children">Children</button>
+        </div>
+        <ul class="search-results" id="searchResults" aria-live="polite"></ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= C. Hero ================= -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container-xl">
+        <div class="row align-items-center g-0">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="hero-copy">
+              <p class="eyebrow anim-up" style="--d:.1s">New Season Collection 2026</p>
+              <h1 id="heroTitle" class="hero-title anim-up" style="--d:.25s">Style That Speaks.<br><em>Confidence</em> That Lasts.</h1>
+              <p class="hero-sub anim-up" style="--d:.4s">Discover timeless fashion for every generation.</p>
+              <div class="hero-cta anim-up" style="--d:.55s">
+                <a href="#featured" class="btn btn-brand" data-filter="women">Shop Women</a>
+                <a href="#featured" class="btn btn-outline-brand" data-filter="all">Explore Collection</a>
+              </div>
+              <ul class="hero-stats anim-up" style="--d:.7s">
+                <li><strong>Men</strong><span>Smart &amp; casual</span></li>
+                <li><strong>Women</strong><span>Dresses &amp; more</span></li>
+                <li><strong>Children</strong><span>Play-ready</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <figure class="hero-media anim-fade">
+              <img src="assets/images/hero-woman.jpg" alt="Woman in a white sleeveless top and wide-leg blue jeans posing with one foot on a chair" width="1200" height="1500" fetchpriority="high">
+              <figcaption class="hero-tag">
+                <span>Editor's Pick</span>
+                <strong>The Denim Edit</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= D. Categories ================= -->
+    <section class="section" id="categories" aria-labelledby="catTitle">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <p class="eyebrow">Collections</p>
+          <h2 id="catTitle">Shop By Category</h2>
+          <p>Find the perfect style for everyone.</p>
+        </header>
+
+        <div class="row g-3 g-md-4">
+          <div class="col-md-4 reveal">
+            <article class="category-card">
+              <img src="assets/images/category-men.jpg" alt="Man in a tan suede jacket, black shirt and slim blue jeans" loading="lazy" width="900" height="1125">
+              <div class="category-overlay">
+                <h3>Men</h3>
+                <a href="#featured" class="btn btn-light-brand" data-filter="men">Explore Men</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 reveal" style="--d:.1s">
+            <article class="category-card">
+              <img src="assets/images/category-women.jpg" alt="Woman in a flowing red maxi dress twirling in a garden" loading="lazy" width="900" height="1125">
+              <div class="category-overlay">
+                <h3>Women</h3>
+                <a href="#featured" class="btn btn-light-brand" data-filter="women">Explore Women</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 reveal" style="--d:.2s">
+            <article class="category-card">
+              <img src="assets/images/category-children.jpg" alt="Smiling boy in a navy cardigan, bow tie and bright blue shorts" loading="lazy" width="900" height="1125">
+              <div class="category-overlay">
+                <h3>Children</h3>
+                <a href="#featured" class="btn btn-light-brand" data-filter="children">Explore Children</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= E. Featured products ================= -->
+    <section class="section section-cream" id="featured" aria-labelledby="featTitle">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <p class="eyebrow">Curated For You</p>
+          <h2 id="featTitle">Our Featured Collection</h2>
+          <p>Explore styles selected just for you.</p>
+        </header>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter featured products">
+          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-tab="all">All</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-tab="men">Men</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-tab="women">Women</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-tab="children">Children</button>
+        </div>
+
+        <div class="row g-3 g-md-4 product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= F. Promo banner ================= -->
+    <section class="promo" aria-labelledby="promoTitle">
+      <div class="promo-bg" role="img" aria-label="Rail of neutral-toned knitwear and coats beside dried pampas grass"></div>
+      <div class="container-xl position-relative">
+        <div class="promo-content reveal">
+          <p class="eyebrow eyebrow-light">Limited Season</p>
+          <h2 id="promoTitle">Refresh Your Wardrobe</h2>
+          <p>New styles. Fresh looks. Everyday confidence.</p>
+          <a href="#featured" class="btn btn-light-brand" data-filter="all">Shop The Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= G. New arrivals ================= -->
+    <section class="section" id="new-arrivals" aria-labelledby="newTitle">
+      <div class="container-xl">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow">Just Landed</p>
+            <h2 id="newTitle">New Arrivals</h2>
+          </div>
+          <a href="#featured" class="btn btn-outline-brand d-none d-md-inline-block" data-filter="all">View Collection</a>
+        </div>
+
+        <div class="arrivals-track" id="arrivalsGrid"></div>
+
+        <div class="text-center mt-4 d-md-none">
+          <a href="#featured" class="btn btn-outline-brand" data-filter="all">View Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= H. Why shop with us ================= -->
+    <section class="section section-cream" id="about" aria-labelledby="whyTitle">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <p class="eyebrow">About Sriyani</p>
+          <h2 id="whyTitle">Why Shop With Us?</h2>
+          <p>Fashion you can trust, chosen with care for the whole family.</p>
+        </header>
+        <div class="row g-4">
+          <div class="col-6 col-lg-3 reveal">
+            <div class="feature">
+              <span class="feature-icon"><i class="bi bi-gem" aria-hidden="true"></i></span>
+              <h3>Quality Fashion</h3>
+              <p>Carefully selected clothing for everyday style.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 reveal" style="--d:.1s">
+            <div class="feature">
+              <span class="feature-icon"><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i></span>
+              <h3>Multiple Collections</h3>
+              <p>Fashion for men, women and children.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 reveal" style="--d:.2s">
+            <div class="feature">
+              <span class="feature-icon"><i class="bi bi-bag-check" aria-hidden="true"></i></span>
+              <h3>Easy Shopping</h3>
+              <p>Browse products conveniently online.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 reveal" style="--d:.3s">
+            <div class="feature">
+              <span class="feature-icon"><i class="bi bi-headset" aria-hidden="true"></i></span>
+              <h3>Customer Support</h3>
+              <p>Friendly assistance whenever you need it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= I. Newsletter ================= -->
+    <section class="newsletter" aria-labelledby="newsTitle">
+      <div class="container-xl">
+        <div class="newsletter-inner reveal">
+          <h2 id="newsTitle">Stay in Style</h2>
+          <p>Subscribe to receive updates about new collections and special offers.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-field">
+              <label for="newsEmail" class="visually-hidden">Email address</label>
+              <input type="email" id="newsEmail" class="form-control" placeholder="Enter your email address" autocomplete="email" required aria-describedby="newsFeedback">
+              <button type="submit" class="btn btn-brand">Subscribe</button>
+            </div>
+            <div class="newsletter-feedback" id="newsFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= J. Footer ================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container-xl">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a class="brand brand-light" href="#top" aria-label="Sriyani Clothing Shop — back to top">
+            <span class="brand-name">Sriyani</span>
+            <span class="brand-tag">Clothing Shop</span>
+          </a>
+          <p class="footer-about">Timeless, quality fashion for men, women and children. We bring carefully chosen styles to Sri Lankan families — made for everyday confidence.</p>
+          <ul class="social" aria-label="Social media">
+            <li><a href="#" aria-label="Facebook (coming soon)" data-placeholder><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="Instagram (coming soon)" data-placeholder><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="TikTok (coming soon)" data-placeholder><i class="bi bi-tiktok" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="WhatsApp (coming soon)" data-placeholder><i class="bi bi-whatsapp" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#featured">Shop</a></li>
+            <li><a href="#featured" data-filter="men">Men</a></li>
+            <li><a href="#featured" data-filter="women">Women</a></li>
+            <li><a href="#featured" data-filter="children">Children</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="footer-title">Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#" data-placeholder>Shipping &amp; Delivery</a></li>
+            <li><a href="#" data-placeholder>Returns &amp; Exchanges</a></li>
+            <li><a href="#" data-placeholder>Size Guide</a></li>
+            <li><a href="#" data-placeholder>FAQs</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-title">Contact Us</h3>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Store address — to be updated</span></li>
+            <li><i class="bi bi-telephone" aria-hidden="true"></i><span>Phone number — to be updated</span></li>
+            <li><i class="bi bi-envelope" aria-hidden="true"></i><span>Email address — to be updated</span></li>
+            <li><i class="bi bi-clock" aria-hidden="true"></i><span>Opening hours — to be updated</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Sriyani Clothing Shop. All rights reserved.</p>
+        <p class="footer-pay" aria-label="Accepted payments">
+          <i class="bi bi-credit-card" aria-hidden="true"></i> Visa &middot; Mastercard &middot; Cash on Delivery
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- ================= Quick View modal ================= -->
+  <div class="modal fade" id="quickView" tabindex="-1" aria-labelledby="qvTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-sm-down">
+      <div class="modal-content quickview">
+        <button type="button" class="btn-close qv-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="row g-0">
+          <div class="col-md-6">
+            <div class="qv-media"><img id="qvImage" src="assets/images/mens-casual-shirt.jpg" alt=""></div>
+          </div>
+          <div class="col-md-6">
+            <div class="qv-body">
+              <p class="eyebrow" id="qvCategory"></p>
+              <h2 id="qvTitle" class="qv-title"></h2>
+              <p class="qv-price" id="qvPrice"></p>
+              <p class="qv-desc" id="qvDesc"></p>
+
+              <fieldset class="qv-group">
+                <legend>Size</legend>
+                <div class="size-options" id="qvSizes"></div>
+              </fieldset>
+
+              <div class="qv-group">
+                <span class="qv-label" id="qvQtyLabel">Quantity</span>
+                <div class="qty-control" role="group" aria-labelledby="qvQtyLabel">
+                  <button type="button" id="qvMinus" aria-label="Decrease quantity"><i class="bi bi-dash"></i></button>
+                  <span id="qvQty">1</span>
+                  <button type="button" id="qvPlus" aria-label="Increase quantity"><i class="bi bi-plus"></i></button>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-brand w-100" id="qvAdd"><i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Bag</button>
+              <ul class="qv-perks">
+                <li><i class="bi bi-truck" aria-hidden="true"></i>Island-wide delivery</li>
+                <li><i class="bi bi-arrow-repeat" aria-hidden="true"></i>Easy exchanges</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Mini cart ================= -->
+  <div class="offcanvas offcanvas-end mini-cart" tabindex="-1" id="miniCart" aria-labelledby="miniCartTitle">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="miniCartTitle">Your Bag <span class="cart-count-inline">(<span data-cart-count>0</span>)</span></h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="mini-cart-items" id="miniCartItems"></ul>
+    </div>
+    <div class="mini-cart-footer" id="miniCartFooter" hidden>
+      <div class="d-flex justify-content-between mb-1"><span>Subtotal</span><strong id="miniCartSubtotal">Rs. 0</strong></div>
+      <p class="small text-muted mb-3">Delivery calculated at checkout.</p>
+      <button type="button" class="btn btn-brand w-100" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- ================= Account modal ================= -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="authModalTitle">Sign In</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="filter-tabs mb-4" role="tablist" aria-label="Sign in or create an account">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-auth-tab="login">Sign In</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-auth-tab="register">Create Account</button>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <label class="visually-hidden" for="loginEmail">Email address</label>
+            <input type="email" id="loginEmail" class="form-control mb-2" placeholder="Email address" required>
+            <label class="visually-hidden" for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" class="form-control mb-3" placeholder="Password" required>
+            <button type="submit" class="btn btn-brand w-100">Sign In</button>
+            <p class="newsletter-feedback mt-3" id="loginFeedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <form id="registerForm" novalidate hidden>
+            <label class="visually-hidden" for="registerName">Full name</label>
+            <input type="text" id="registerName" class="form-control mb-2" placeholder="Full name" required>
+            <label class="visually-hidden" for="registerEmail">Email address</label>
+            <input type="email" id="registerEmail" class="form-control mb-2" placeholder="Email address" required>
+            <label class="visually-hidden" for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" class="form-control mb-3" placeholder="Password (min 6 characters)" required minlength="6">
+            <button type="submit" class="btn btn-brand w-100">Create Account</button>
+            <p class="newsletter-feedback mt-3" id="registerFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div class="toast site-toast" id="siteToast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex align-items-center">
+        <i class="bi bi-check2-circle toast-icon" aria-hidden="true"></i>
+        <div class="toast-body toast-body-text"></div>
+        <button type="button" class="btn-close btn-close-white me-2" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
